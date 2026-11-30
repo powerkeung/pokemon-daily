@@ -2,6 +2,28 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-pc-towel-202612",
+   "title": "寶可夢中心 毛巾新作 2026/12（全 26 款・ダイカット／圧縮タオル 等）",
+   "pids": [
+    "pctowel_wanpachi_diecut",
+    "pctowel_nuoh_diecut",
+    "pctowel_beroringa_diecut",
+    "pctowel_compress_thunders",
+    "pctowel_compress_booster",
+    "pctowel_compress_showers",
+    "pctowel_mikaruge_pouch",
+    "pctowel_half_milotic_jalorda"
+   ]
+  },
+  {
+   "id": "line-maruyoshi-clip-pocket",
+   "title": "マルヨシ ショルダー付きクリップポケット（皮卡丘／百變怪）",
+   "pids": [
+    "maruyoshi_clippocket_pikachu",
+    "maruyoshi_clippocket_metamon"
+   ]
+  },
+  {
    "id": "line-pc-windwave-starters-plush",
    "title": "ぬいぐるみ ハブロウ／ポムケン／ミオリー（『ポケットモンスター ウインド・ウェーブ』最初のパートナー）",
    "pids": [
@@ -266,6 +288,16 @@
   "ta_continue_financier": "費南雪",
   "plush_habrow": "葉眉鳥",
   "plush_pomken": "博姆耿",
-  "plush_miorii": "妙澪兒"
+  "plush_miorii": "妙澪兒",
+  "pctowel_wanpachi_diecut": "來電汪 造型毛巾",
+  "pctowel_nuoh_diecut": "沼王 造型毛巾",
+  "pctowel_beroringa_diecut": "大舌頭 造型毛巾",
+  "pctowel_compress_thunders": "雷之石＆雷伊布",
+  "pctowel_compress_booster": "火之石＆火伊布",
+  "pctowel_compress_showers": "水之石＆水伊布",
+  "pctowel_mikaruge_pouch": "花岩怪 毛巾收納袋",
+  "pctowel_half_milotic_jalorda": "美納斯＆君主蛇",
+  "maruyoshi_clippocket_pikachu": "皮卡丘（黑）",
+  "maruyoshi_clippocket_metamon": "百變怪（荷葉邊）"
  }
 }
