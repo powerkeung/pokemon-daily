@@ -219,6 +219,18 @@
     "upc30th_day",
     "upc30th_night"
    ]
+  },
+  {
+   "id": "line-us-squishmallows-202612",
+   "title": "Pokémon Center Squishmallows 12-inch（可達鴨／菊草葉）",
+   "pids": [
+    "us_squish_psyduck_12",
+    "us_squish_chikorita_12"
+   ],
+   "short": [
+    "可達鴨",
+    "菊草葉"
+   ]
   }
  ],
  "short": {
