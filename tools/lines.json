@@ -2,6 +2,33 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-us-pc-legendary-discoveries",
+   "title": "Pokémon Center Legendary Discoveries Figure（傳說寶可夢 樹脂場景 figure）",
+   "pids": [
+    "us_ld_mewtwo",
+    "us_ld_lugia",
+    "us_ld_hooh",
+    "us_ld_xerneas",
+    "us_ld_yveltal",
+    "us_ld_zygarde"
+   ]
+  },
+  {
+   "id": "line-takaratomy-moncolle-30th-sets",
+   "title": "タカラトミー モンコレ 30周年記念 進化セット／伝説セット",
+   "pids": [
+    "moncolle30_shinka_kanto",
+    "moncolle30_densetsu_johto",
+    "moncolle30_densetsu_hoenn",
+    "moncolle30_densetsu_sinnoh",
+    "moncolle30_densetsu_unova",
+    "moncolle30_densetsu_kalos",
+    "moncolle30_densetsu_alola",
+    "moncolle30_densetsu_galar",
+    "moncolle30_densetsu_paldea"
+   ]
+  },
+  {
    "id": "line-pc-nocturne",
    "title": "POKÉMON NOCTURNE（寶可夢中心 夜行性寶可夢 家品雜貨）",
    "pids": [
