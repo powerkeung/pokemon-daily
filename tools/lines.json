@@ -2,6 +2,55 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-moncolle-pokopia-202612",
+   "title": "モンコレ「ぽこ あ ポケモン コレクション」12/12 新作（トロッコセット／メタモン メタモンカラー）",
+   "pids": [
+    "poco_moncolle_trolley_set",
+    "poco_moncolle_ditto_hat_dittocolor"
+   ]
+  },
+  {
+   "id": "line-pokepla-dialga-202612",
+   "title": "ポケモンプラモコレクション 63 セレクトシリーズ ディアルガ",
+   "pids": [
+    "pokepla_63_dialga"
+   ]
+  },
+  {
+   "id": "line-ptcg-supplies-20261211",
+   "title": "ポケモンカードゲーム 周辺グッズ 12/11 新作（デッキシールド／デッキケース／プレイマットケース）",
+   "pids": [
+    "ptcg_shield_eevee_collection",
+    "ptcg_deckcase_eevee_collection",
+    "ptcg_shield_pg_umbreon_moonlight",
+    "ptcg_matcase_mimikyu",
+    "ptcg_matcase_nige_pikachu",
+    "ptcg_shield_nige_pikachu_kabigon",
+    "ptcg_deckcase_nige_pikachu_kabigon",
+    "ptcg_shield_pikachu_diner",
+    "ptcg_deckcase_pikachu_diner",
+    "ptcg_shield_jupoke_jisshoku",
+    "ptcg_deckcase_jupoke_jisshoku",
+    "ptcg_shield_dondon_donkan_green",
+    "ptcg_shield_sansa_pikachu_yellow",
+    "ptcg_shield_waraji_pikachu_gray",
+    "ptcg_shield_hanagasa_pikachu_purple",
+    "ptcg_shield_nebuta_pikachu_green",
+    "ptcg_shield_kanto_pikachu_green",
+    "ptcg_shield_tanabata_pikachu_yellow"
+   ]
+  },
+  {
+   "id": "line-mary-pokemon-2027",
+   "title": "ポケモン meets メリーチョコレート 2027 バレンタイン（城都 點陣圖）",
+   "pids": [
+    "mary2027_pikachu_case",
+    "mary2027_chiisana_pokemon_can",
+    "mary2027_celebi_can",
+    "mary2027_hooh_can"
+   ]
+  },
+  {
    "id": "line-us-pc-legendary-discoveries",
    "title": "Pokémon Center Legendary Discoveries Figure（傳說寶可夢 樹脂場景 figure）",
    "pids": [
@@ -403,6 +452,31 @@
   "nocturne_clearfile_a4": "A4 文件夾",
   "nocturne_notebook_a5": "A5 硬皮簿",
   "nocturne_maskingtape2": "紙膠帶 2 卷",
-  "nocturne_assort_seal": "貼紙"
+  "nocturne_assort_seal": "貼紙",
+  "ptcg_shield_eevee_collection": "卡套 Eevee Collection（伊布）",
+  "ptcg_deckcase_eevee_collection": "牌盒 Eevee Collection（伊布）",
+  "ptcg_shield_pg_umbreon_moonlight": "卡套 Premium Gloss 月光與月亮伊布【橙】",
+  "ptcg_matcase_mimikyu": "卡墊收納袋 謎擬Ｑ",
+  "ptcg_matcase_nige_pikachu": "卡墊收納袋 逃 皮卡丘",
+  "ptcg_shield_nige_pikachu_kabigon": "卡套 逃 皮卡丘 卡比獸",
+  "ptcg_deckcase_nige_pikachu_kabigon": "牌盒 逃 皮卡丘 卡比獸",
+  "ptcg_shield_pikachu_diner": "卡套 PIKACHU DINER（皮卡丘）",
+  "ptcg_deckcase_pikachu_diner": "牌盒 PIKACHU DINER（皮卡丘）",
+  "ptcg_shield_jupoke_jisshoku": "卡套 十ポケ十色",
+  "ptcg_deckcase_jupoke_jisshoku": "牌盒 十ポケ十色",
+  "ptcg_shield_dondon_donkan_green": "卡套 どんどん どんかん やぁん？【綠】",
+  "ptcg_shield_sansa_pikachu_yellow": "卡套 さんさ踊りごっこ皮卡丘【黃】",
+  "ptcg_shield_waraji_pikachu_gray": "卡套 わらじまつりごっこ皮卡丘【灰】",
+  "ptcg_shield_hanagasa_pikachu_purple": "卡套 花笠まつりごっこ皮卡丘【紫】",
+  "ptcg_shield_nebuta_pikachu_green": "卡套 ねぶた祭ごっこ皮卡丘【綠】",
+  "ptcg_shield_kanto_pikachu_green": "卡套 竿燈まつりごっこ皮卡丘【綠】",
+  "ptcg_shield_tanabata_pikachu_yellow": "卡套 七夕まつりごっこ皮卡丘【黃】",
+  "mary2027_pikachu_case": "皮卡丘收納包",
+  "mary2027_chiisana_pokemon_can": "小小寶可夢罐",
+  "mary2027_celebi_can": "時拉比罐",
+  "mary2027_hooh_can": "鳳王罐",
+  "poco_moncolle_trolley_set": "玩具套組",
+  "poco_moncolle_ditto_hat_dittocolor": "公仔",
+  "pokepla_63_dialga": "模型"
  }
 }
