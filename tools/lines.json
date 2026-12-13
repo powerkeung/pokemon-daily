@@ -2,6 +2,15 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-us-pc-crocs-202612",
+   "title": "Pokémon Center × Crocs Classic Clog（皮卡丘／胖丁／耿鬼）",
+   "pids": [
+    "us_crocs_pikachu",
+    "us_crocs_jigglypuff",
+    "us_crocs_gengar"
+   ]
+  },
+  {
    "id": "line-moncolle-pokopia-202612",
    "title": "モンコレ「ぽこ あ ポケモン コレクション」12/12 新作（トロッコセット／メタモン メタモンカラー）",
    "pids": [
