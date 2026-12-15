@@ -2,6 +2,21 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-juchheim-pokemon-2027vd",
+   "title": "ユーハイム（ポケモン）2027 バレンタイン（年輪蛋糕／餅乾 情人節限定）",
+   "pids": [
+    "juch27_stickbaum4",
+    "juch27_stickbaum6",
+    "juch27_biscuit_assort",
+    "juch27_minichocobaum",
+    "juch27_baumspitz",
+    "juch27_monsterball_baum",
+    "juch27_millefeuille5",
+    "juch27_millefeuille9",
+    "juch27_cookie_choco"
+   ]
+  },
+  {
    "id": "line-us-pc-crocs-202612",
    "title": "Pokémon Center × Crocs Classic Clog（皮卡丘／胖丁／耿鬼）",
    "pids": [
@@ -486,6 +501,15 @@
   "mary2027_hooh_can": "鳳王罐",
   "poco_moncolle_trolley_set": "玩具套組",
   "poco_moncolle_ditto_hat_dittocolor": "公仔",
-  "pokepla_63_dialga": "模型"
+  "pokepla_63_dialga": "模型",
+  "juch27_stickbaum4": "年輪蛋糕條 4 個入",
+  "juch27_stickbaum6": "年輪蛋糕條 6 個入",
+  "juch27_biscuit_assort": "餅乾綜合罐",
+  "juch27_minichocobaum": "迷你巧克力年輪蛋糕罐",
+  "juch27_baumspitz": "巧克力年輪蛋糕一口酥",
+  "juch27_monsterball_baum": "精靈球年輪蛋糕",
+  "juch27_millefeuille5": "千層派 5 個入",
+  "juch27_millefeuille9": "千層派 9 個入罐",
+  "juch27_cookie_choco": "巧克力餅乾罐"
  }
 }
