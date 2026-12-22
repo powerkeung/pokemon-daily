@@ -2,6 +2,18 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-localacts-nagasaki-202612",
+   "title": "ポケモンローカルActs物産展 in 長崎（12/25 開幕・新商品／先行商品）",
+   "pids": [
+    "localacts_tshirt_nagasaki",
+    "localacts_cushion_denryu",
+    "localacts_leisuresheet",
+    "localacts_acstand_denryu",
+    "localacts_mascot_denryu",
+    "localacts_mascot_nassy"
+   ]
+  },
+  {
    "id": "line-juchheim-pokemon-2027vd",
    "title": "ユーハイム（ポケモン）2027 バレンタイン（年輪蛋糕／餅乾 情人節限定）",
    "pids": [
