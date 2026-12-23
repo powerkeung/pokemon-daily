@@ -2,6 +2,64 @@
  "_說明": "系列合併設定：每個 line 嘅 id 一經使用就唔好改（「一個月內不再提醒」靠佢）。pids 係旗下 SKU 嘅 data-product-id；short 係 SKU 細標籤。",
  "lines": [
   {
+   "id": "line-us-dolly-noire-202612",
+   "title": "Pokémon × Dolly Noire",
+   "pids": [
+    "us_dollynoire_giratina_sweatshirt",
+    "us_dollynoire_lugia_cardigan",
+    "us_dollynoire_rayquaza_sweatshirt",
+    "us_dollynoire_infernape_sweater",
+    "us_dollynoire_laketrio_hoodie",
+    "us_dollynoire_laketrio_sweatpants",
+    "us_dollynoire_lugia_duffel",
+    "us_dollynoire_giratina_mini_duffel",
+    "us_dollynoire_lucario_hat",
+    "us_dollynoire_giratina_hat",
+    "us_dollynoire_piplup_beanie",
+    "us_dollynoire_masterball_beanie"
+   ]
+  },
+  {
+   "id": "line-avail-pokemon-202701",
+   "title": "アベイル × ポケットモンスター（2027年1月）",
+   "pids": [
+    "avail202701_mascot",
+    "avail202701_storagebox",
+    "avail202701_apron",
+    "avail202701_shoppingbag_kanto",
+    "avail202701_tote",
+    "avail202701_kinchaku_s",
+    "avail202701_kinchaku_l",
+    "avail202701_shoulderbag",
+    "avail202701_pouchcharm",
+    "avail202701_drawstring_2way",
+    "avail202701_tote_2way",
+    "avail202701_wallet",
+    "avail202701_bodybag",
+    "avail202701_shoppingbag_pattern",
+    "avail202701_scarf_boston",
+    "avail202701_charmpouch",
+    "avail202701_pillow",
+    "avail202701_pillowpad",
+    "avail202701_pillowcase",
+    "avail202701_blanket",
+    "avail202701_shikipad",
+    "avail202701_singleket",
+    "avail202701_zabuton",
+    "avail202701_halfket"
+   ]
+  },
+  {
+   "id": "line-johnmasters-pikachu-202701",
+   "title": "ジョンマスターオーガニック ピカチュウ スペシャルデザイン 第2弾",
+   "pids": [
+    "jmo_pikachu2_haircare_set",
+    "jmo_pikachu2_paddle_brush",
+    "jmo_pikachu2_paddle_brush_mini",
+    "jmo_pikachu2_lip_calm"
+   ]
+  },
+  {
    "id": "line-localacts-nagasaki-202612",
    "title": "ポケモンローカルActs物産展 in 長崎（12/25 開幕・新商品／先行商品）",
    "pids": [
@@ -83,7 +141,11 @@
     "mary2027_pikachu_case",
     "mary2027_chiisana_pokemon_can",
     "mary2027_celebi_can",
-    "mary2027_hooh_can"
+    "mary2027_hooh_can",
+    "mary2027_tabidachi_can",
+    "mary2027_espeon_umbreon_box",
+    "mary2027_lugia_can",
+    "mary2027_raikou_entei_suicune_can"
    ]
   },
   {
