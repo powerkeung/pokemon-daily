@@ -441,6 +441,84 @@
     "可達鴨",
     "菊草葉"
    ]
+  },
+  {
+   "id": "line-pco-new-20261223",
+   "title": "ポケモンセンターオンライン 12/23 新上架（クリアタンブラー／おでかけウォレット／ラインストーンマスコットクリーナー）",
+   "pids": [
+    "pco_tumbler_sweets_time",
+    "pco_tumbler_sweet_flower",
+    "pco_tumbler_simple_brown",
+    "pco_tumbler_flower_chirashi",
+    "pco_odekake_wallet_black",
+    "pco_odekake_wallet_blue",
+    "pco_rhinestone_cleaner_koduck",
+    "pco_rhinestone_cleaner_dedenne",
+    "pco_rhinestone_cleaner_pichu",
+    "pco_rhinestone_cleaner_purin"
+   ],
+   "short": [
+    "透明杯 370ml 甜點時光（皮卡丘・伊布）",
+    "透明杯 370ml 甜美花（皮卡丘・仙子伊布）",
+    "透明杯 450ml 簡約啡（皮卡丘・伊布）",
+    "透明杯 450ml 花紋（伊布家族）",
+    "外出銀包 黑色（附肩帶）",
+    "外出銀包 藍色（附肩帶）",
+    "水鑽公仔掛飾清潔布 可達鴨",
+    "水鑽公仔掛飾清潔布 咚咚鼠",
+    "水鑽公仔掛飾清潔布 皮丘",
+    "水鑽公仔掛飾清潔布 胖丁"
+   ]
+  },
+  {
+   "id": "line-scaleworld-hoenn-202612",
+   "title": "ポケモンスケールワールド ホウエン地方 25–30（食玩盒玩公仔）",
+   "pids": [
+    "scaleworld_hoenn_25",
+    "scaleworld_hoenn_26",
+    "scaleworld_hoenn_27",
+    "scaleworld_hoenn_28",
+    "scaleworld_hoenn_29",
+    "scaleworld_hoenn_30"
+   ],
+   "short": [
+    "25 木守宮・森林蜥蜴",
+    "26 火稚雞・力壯雞・土狼犬",
+    "27 水躍魚・沼躍魚・向尾喵",
+    "28 火焰雞",
+    "29 小遙（ORAS 版）",
+    "30 祐樹（ORAS 版）"
+   ]
+  },
+  {
+   "id": "line-pokepeace-twinkle-pco-202612",
+   "title": "ポケピース トゥインクル（PCO 周邊：3連アクリルキーホルダー／サガラステッカー／ぬいぐるみキャリーポーチ）",
+   "pids": [
+    "pokepeace_twinkle_3ren_pikachu_purin",
+    "pokepeace_twinkle_3ren_pichu_wakkanezumi",
+    "pokepeace_twinkle_3ren_hibanny_nyasper",
+    "pokepeace_twinkle_3ren_pocchama",
+    "pokepeace_twinkle_sagara_pikachu",
+    "pokepeace_twinkle_sagara_purin",
+    "pokepeace_twinkle_sagara_mokuroh",
+    "pokepeace_twinkle_sagara_wakkanezumi",
+    "pokepeace_twinkle_carry_pikachu",
+    "pokepeace_twinkle_carry_purin",
+    "pokepeace_twinkle_carry_wakkanezumi"
+   ],
+   "short": [
+    "三連亞克力鎖匙扣 皮卡丘・胖丁",
+    "三連亞克力鎖匙扣 皮丘・一對鼠",
+    "三連亞克力鎖匙扣 炎兔兒・妙喵",
+    "三連亞克力鎖匙扣 波加曼・木木梟・小仙奶",
+    "毛巾繡貼紙 皮卡丘",
+    "毛巾繡貼紙 胖丁",
+    "毛巾繡貼紙 木木梟",
+    "毛巾繡貼紙 一對鼠",
+    "布偶外出袋 皮卡丘",
+    "布偶外出袋 胖丁",
+    "布偶外出袋 一對鼠"
+   ]
   }
  ],
  "short": {
@@ -584,6 +662,33 @@
   "juch27_monsterball_baum": "精靈球年輪蛋糕",
   "juch27_millefeuille5": "千層派 5 個入",
   "juch27_millefeuille9": "千層派 9 個入罐",
-  "juch27_cookie_choco": "巧克力餅乾罐"
+  "juch27_cookie_choco": "巧克力餅乾罐",
+  "pco_tumbler_sweets_time": "透明杯 370ml 甜點時光（皮卡丘・伊布）",
+  "pco_tumbler_sweet_flower": "透明杯 370ml 甜美花（皮卡丘・仙子伊布）",
+  "pco_tumbler_simple_brown": "透明杯 450ml 簡約啡（皮卡丘・伊布）",
+  "pco_tumbler_flower_chirashi": "透明杯 450ml 花紋（伊布家族）",
+  "pco_odekake_wallet_black": "外出銀包 黑色（附肩帶）",
+  "pco_odekake_wallet_blue": "外出銀包 藍色（附肩帶）",
+  "pco_rhinestone_cleaner_koduck": "水鑽公仔掛飾清潔布 可達鴨",
+  "pco_rhinestone_cleaner_dedenne": "水鑽公仔掛飾清潔布 咚咚鼠",
+  "pco_rhinestone_cleaner_pichu": "水鑽公仔掛飾清潔布 皮丘",
+  "pco_rhinestone_cleaner_purin": "水鑽公仔掛飾清潔布 胖丁",
+  "scaleworld_hoenn_25": "25 木守宮・森林蜥蜴",
+  "scaleworld_hoenn_26": "26 火稚雞・力壯雞・土狼犬",
+  "scaleworld_hoenn_27": "27 水躍魚・沼躍魚・向尾喵",
+  "scaleworld_hoenn_28": "28 火焰雞",
+  "scaleworld_hoenn_29": "29 小遙（ORAS 版）",
+  "scaleworld_hoenn_30": "30 祐樹（ORAS 版）",
+  "pokepeace_twinkle_3ren_pikachu_purin": "三連亞克力鎖匙扣 皮卡丘・胖丁",
+  "pokepeace_twinkle_3ren_pichu_wakkanezumi": "三連亞克力鎖匙扣 皮丘・一對鼠",
+  "pokepeace_twinkle_3ren_hibanny_nyasper": "三連亞克力鎖匙扣 炎兔兒・妙喵",
+  "pokepeace_twinkle_3ren_pocchama": "三連亞克力鎖匙扣 波加曼・木木梟・小仙奶",
+  "pokepeace_twinkle_sagara_pikachu": "毛巾繡貼紙 皮卡丘",
+  "pokepeace_twinkle_sagara_purin": "毛巾繡貼紙 胖丁",
+  "pokepeace_twinkle_sagara_mokuroh": "毛巾繡貼紙 木木梟",
+  "pokepeace_twinkle_sagara_wakkanezumi": "毛巾繡貼紙 一對鼠",
+  "pokepeace_twinkle_carry_pikachu": "布偶外出袋 皮卡丘",
+  "pokepeace_twinkle_carry_purin": "布偶外出袋 胖丁",
+  "pokepeace_twinkle_carry_wakkanezumi": "布偶外出袋 一對鼠"
  }
 }
