@@ -519,6 +519,26 @@
     "布偶外出袋 胖丁",
     "布偶外出袋 一對鼠"
    ]
+  },
+  {
+   "id": "line-sanei-pokopia-mascot-202612",
+   "title": "三英貿易『ぽこ あ ポケモン』マスコット（PPM01–PPM06）",
+   "pids": [
+    "sanei_ppm01",
+    "sanei_ppm02",
+    "sanei_ppm03",
+    "sanei_ppm04",
+    "sanei_ppm05",
+    "sanei_ppm06"
+   ],
+   "short": [
+    "百變怪（人類變身・漁夫帽）",
+    "百變怪（人類變身・鴨舌帽）",
+    "皮卡丘（淡色）",
+    "百變怪＆飄飄球",
+    "百變怪（拉普拉斯變身）",
+    "百變怪（快龍變身）"
+   ]
   }
  ],
  "short": {
@@ -689,6 +709,12 @@
   "pokepeace_twinkle_sagara_wakkanezumi": "毛巾繡貼紙 一對鼠",
   "pokepeace_twinkle_carry_pikachu": "布偶外出袋 皮卡丘",
   "pokepeace_twinkle_carry_purin": "布偶外出袋 胖丁",
-  "pokepeace_twinkle_carry_wakkanezumi": "布偶外出袋 一對鼠"
+  "pokepeace_twinkle_carry_wakkanezumi": "布偶外出袋 一對鼠",
+  "sanei_ppm01": "百變怪（人類變身・漁夫帽）",
+  "sanei_ppm02": "百變怪（人類變身・鴨舌帽）",
+  "sanei_ppm03": "皮卡丘（淡色）",
+  "sanei_ppm04": "百變怪＆飄飄球",
+  "sanei_ppm05": "百變怪（拉普拉斯變身）",
+  "sanei_ppm06": "百變怪（快龍變身）"
  }
 }
