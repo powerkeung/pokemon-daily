@@ -539,6 +539,20 @@
     "百變怪（拉普拉斯變身）",
     "百變怪（快龍變身）"
    ]
+  },
+  {
+   "id": "line-pc-fuwafuwa-daki-202701",
+   "title": "ふわふわ抱きぬいぐるみ ロコン・ヒノアラシ・メラルバ",
+   "pids": [
+    "fuwafuwa_rokon",
+    "fuwafuwa_hinoarashi",
+    "fuwafuwa_meraruba"
+   ],
+   "short": [
+    "六尾",
+    "火球鼠",
+    "燃燒蟲"
+   ]
   }
  ],
  "short": {
@@ -715,6 +729,9 @@
   "sanei_ppm03": "皮卡丘（淡色）",
   "sanei_ppm04": "百變怪＆飄飄球",
   "sanei_ppm05": "百變怪（拉普拉斯變身）",
-  "sanei_ppm06": "百變怪（快龍變身）"
+  "sanei_ppm06": "百變怪（快龍變身）",
+  "fuwafuwa_rokon": "六尾",
+  "fuwafuwa_hinoarashi": "火球鼠",
+  "fuwafuwa_meraruba": "燃燒蟲"
  }
 }
